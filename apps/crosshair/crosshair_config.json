@@ -1,0 +1,13 @@
+{
+  "visible_on_start": true,
+  "crosshair_color": "#00FFAA",
+  "line_width": 2,
+  "triangle_size": 5,
+  "triangle_base_half": 4,
+  "triangle_height": 4,
+  "triangle_offset_y": 0,
+  "transparent_chroma": "#FF00FF",
+  "preset_colors": ["#00FFAA", "#FFFFFF", "#FF4444", "#FFFF00"],
+  "toggle_key_vk": 119,
+  "cycle_color_key_vk": 120
+}

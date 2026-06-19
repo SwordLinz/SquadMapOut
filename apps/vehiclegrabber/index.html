@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>抢载具命令生成器</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>抢载具命令生成器</h1>
+      <p>本地静态版，不需要登录，不连接外部服务。</p>
+    </div>
+    <div class="actions">
+      <button id="copyCommand" type="button">复制命令</button>
+      <button id="resetForm" type="button" class="secondary">重置</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel maps">
+      <div class="section-title">
+        <h2>地图名称</h2>
+        <span id="selectedMapLabel"></span>
+      </div>
+      <div id="mapGrid" class="tile-grid"></div>
+    </section>
+
+    <section class="panel modes">
+      <div class="section-title">
+        <h2>游戏模式</h2>
+        <span id="selectedModeLabel"></span>
+      </div>
+      <div id="modeGrid" class="stack-list"></div>
+    </section>
+
+    <section class="panel factions">
+      <div class="section-title">
+        <h2>阵营选择</h2>
+        <span id="selectedFactionLabel"></span>
+      </div>
+      <div id="factionGrid" class="tile-grid compact"></div>
+    </section>
+
+    <section class="panel units">
+      <div class="section-title">
+        <h2>编制选择</h2>
+        <span id="selectedUnitLabel"></span>
+      </div>
+      <div id="unitGrid" class="stack-list scroll"></div>
+    </section>
+
+    <section class="panel vehicles">
+      <div class="section-title">
+        <h2>选择载具</h2>
+        <span id="selectedVehicleLabel"></span>
+      </div>
+      <div id="vehicleGrid" class="vehicle-list"></div>
+      <button id="addVehicle" type="button" class="add-button">新增载具</button>
+    </section>
+
+    <section class="panel settings">
+      <h2>特殊模式</h2>
+      <label><input id="lockSquad" type="checkbox"> 锁队</label>
+      <label><input id="commonName" type="checkbox" checked> 队名通俗</label>
+      <label><input id="cycleMode" type="checkbox" checked> 循环抢车</label>
+      <label class="range-row">
+        <span>命令间隔</span>
+        <input id="commandDelay" type="range" min="0" max="20" value="0">
+        <strong id="delayLabel">0</strong>
+      </label>
+    </section>
+
+    <section class="panel command-panel">
+      <h2>命令</h2>
+      <textarea id="commandOutput" spellcheck="false"></textarea>
+      <div class="log-title">日志</div>
+      <textarea id="logOutput" readonly></textarea>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
